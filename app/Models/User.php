@@ -21,6 +21,12 @@ class User extends Authenticatable
         'name',
         'email',
         'password',
+        'xp',
+        'score_history',
+        'score_art',
+        'score_geography',
+        'score_science',
+        'score_sports',
     ];
 
     /**
